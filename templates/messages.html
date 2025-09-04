@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="messages-container">
+  <h2>Contact Form Submissions</h2>
+
+  {% if messages %}
+    {% for msg in messages %}
+      <div class="message-card">
+        <p><strong>Name:</strong> {{ msg.name }}</p>
+        <p><strong>Email:</strong> <a href="mailto:{{ msg.email }}">{{ msg.email }}</a></p>
+        <p><strong>Message:</strong></p>
+        <pre>{{ msg.message }}</pre>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>No messages have been submitted yet.</p>
+  {% endif %}
+
+</section>
+{% endblock %}

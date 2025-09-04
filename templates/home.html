@@ -1,0 +1,179 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<section class="hero" >
+  <div class="hero-text" data-aos="fade-right">
+  <p class="greeting">Hello<span class="orange-dot">.</span></p>
+  <p class="intro-name">I’m Aqib</p>
+  <h1>
+    Data Analyst &<br>Sr. Python Engineer
+  </h1>
+  <div class="hero-buttons">
+    <a href="{{ url_for('contact') }}" class="btn primary">Hire Me</a>
+    <a href="{{ url_for('static', filename='Aqib_Qureshi_CV.pdf') }}" class="btn secondary" download>Download CV</a>
+  </div>
+</div>
+
+  <div class="hero-image" data-aos="fade-up">
+    <img src="{{ url_for('static', filename='profile_pic.png') }}" alt="Aqib Qureshi">
+  </div>
+</section>
+
+<!-- Skills bar spans full width -->
+<div class="skills-bar" data-aos="fade-up">
+  <span>Python</span><span>Pandas, Numpy, Matplotlib, scikit learn</span><span>Full Stack Developer</span><span>Flask</span>
+  <span>SQL</span><span>Power BI</span><span>JavaScript</span>
+  <span>HTML</span><span>CSS</span>
+</div>
+
+
+<section id="about" class="about-section">
+
+  <div class="services-column"  data-aos="fade-right">
+    <div class="service-item">
+      <i class="fas fa-chart-line"></i>
+      <div>
+        <h4>Data Analysis & BI (MOROCCAN TASTE)</h4> 
+        <p>Creating insights from data using Python, SQL, and Power BI.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-code"></i>
+      <div>
+        <h4>Full-Stack Development (NI GLOBAL SOFT)</h4>
+        <p>Building complete web solutions with Flask and modern frontend tools.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <i class="fab fa-python"></i>
+      <div>
+        <h4>Python Engineering</h4>
+        <p>Designing and optimizing robust, scalable Python applications.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-column"  data-aos="fade-right">
+    <h2>About Me</h2>
+    <p>
+      A highly motivated and detail-oriented computer engineer with a stellar
+      academic record and proficiency in Python, Power BI, SQL, Django,
+      and data structures.
+    </p>
+    <div class="stats">
+      <div>
+        <strong>10+</strong>
+        <span>Completed Projects</span>
+      </div>
+      <div>
+        <strong>95%</strong>
+        <span>Client Satisfaction</span>
+      </div>
+      <div>
+        <strong>3+</strong>
+        <span>Years of Experience</span>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- New Projects Timeline Section -->
+<section id="projects" class="projects-section">
+
+  <h2 data-aos="fade-up">My Projects</h2>
+
+  <div class="project-timeline">
+
+    <div class="project-item" data-aos="fade-up">
+      <div class="project-icon">
+        <i class="fas fa-robot"></i>
+      </div>
+      <div class="project-content">
+        <h3>House Rent Prediction Model</h3>
+        <p>
+          Built a predictive model using scikit-learn to estimate house rent based on various features. Performed data cleaning, feature scaling, trained multiple models, and deployed the final model with a Flask API.
+        </p>
+        <div class="project-tags">
+          <span>Scikit-learn</span>
+          <span>Flask</span>
+          <span>Machine Learning</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item" data-aos="fade-up">
+      <div class="project-icon">
+        <i class="fas fa-address-card"></i>
+      </div>
+      <div class="project-content">
+        <h3>Flask Personal Portfolio (This Website)</h3>
+        <p>
+          A personal portfolio website built from scratch to demonstrate full-stack knowledge, including backend logic with Flask, a SQLite database for the contact form, and a responsive UI with modern HTML and CSS.
+        </p>
+        <div class="project-tags">
+          <span>Flask</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>SQLite</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item" data-aos="fade-up">
+      <div class="project-icon">
+        <i class="fas fa-microphone-alt"></i>
+      </div>
+      <div class="project-content">
+        <h3>AI Desktop Assistant</h3>
+        <p>
+          A voice-activated assistant that can open applications, search the web via the Wikipedia API, and answer questions. This project showcases skills in Python, API integration, and system automation.
+        </p>
+        <div class="project-tags">
+          <span>Python</span>
+          <span>SpeechRecognition</span>
+          <span>pyttsx3</span>
+          <span>Wikipedia API</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item" data-aos="fade-up">
+      <div class="project-icon">
+        <i class="fas fa-file-pdf"></i>
+      </div>
+      <div class="project-content">
+        <h3>Automated Report Generator</h3>
+        <p>
+          A Python script that automates a common manual task by pulling raw data directly from an SQL database and generating weekly or monthly KPI reports in PDF format.
+        </p>
+        <div class="project-tags">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>Report Automation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-item" data-aos="fade-up">
+      <div class="project-icon">
+        <i class="fas fa-tachometer-alt"></i>
+      </div>
+      <div class="project-content">
+        <h3>Sales Dashboard</h3>
+        <p>
+          An interactive Power BI dashboard featuring filters, KPIs, and revenue trendlines. The dashboard connects to raw SQL data to provide clear and actionable business insights through data visualization.
+        </p>
+        <div class="project-tags">
+          <span>Power BI</span>
+          <span>SQL</span>
+          <span>Excel</span>
+          <span>Data Visualization</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
